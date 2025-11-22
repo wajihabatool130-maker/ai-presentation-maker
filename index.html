@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Slide Generator</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- WebLLM library -->
+    <script src="https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm/dist/web-llm.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1>AI Presentation Slide Generator</h1>
+
+        <input type="text" id="topic" placeholder="Enter your topic (e.g., Climate Change)" />
+
+        <select id="slideCount">
+            <option value="3">3 Slides</option>
+            <option value="5">5 Slides</option>
+            <option value="7">7 Slides</option>
+        </select>
+
+        <button id="generateBtn">Generate Slides</button>
+
+        <p id="loading">Loading AI model... Please wait</p>
+
+        <div class="result" id="result">Slides will appear here...</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
